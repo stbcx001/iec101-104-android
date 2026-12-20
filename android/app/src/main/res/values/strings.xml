@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IEC101/104报文解析</string>
+    <string name="main_title">报文解析</string>
+    <string name="pick_file">选择文件并开始解析</string>
+    <string name="menu_add_table">添加点表</string>
+    <string name="menu_delete_table">删除点表</string>
+    <string name="menu_templates">点表格式模板</string>
+    <string name="export_html">导出 HTML</string>
+    <string name="export_csv">导出 CSV</string>
+    <string name="last_result">上次解析结果</string>
+</resources>

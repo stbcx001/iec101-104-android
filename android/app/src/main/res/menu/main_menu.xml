@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_add_table"
+        android:title="@string/menu_add_table" />
+    <item
+        android:id="@+id/action_delete_table"
+        android:title="@string/menu_delete_table" />
+    <item
+        android:id="@+id/action_templates"
+        android:title="@string/menu_templates" />
+</menu>
